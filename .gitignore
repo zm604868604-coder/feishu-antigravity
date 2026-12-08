@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.sessions.json
+.agent_sessions/
+.media/
+__pycache__/
+*.pyc
+*.log
+.venv/
+.DS_Store
